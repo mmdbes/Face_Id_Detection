@@ -11,27 +11,6 @@ https://www.kaggle.com/datasets/debarghamitraroy/casia-webface
 📈 سطح زیر نمودار  (AUC): 0.9852
 ==============================================================
 ![2](Images/2.png)
-Employee_ID  Status  Match_Confidence CheckIn_Time
-     Emp_01 Present             0.493     15:26:32
-     Emp_02 Present             0.534     15:26:34
-     Emp_03 Present             0.680     15:26:36
-     Emp_04 Present             0.724     15:26:38
-     Emp_05 Present             0.486     15:26:41
-     Emp_06 Present             0.690     15:26:45
-     Emp_07 Present             0.571     15:26:47
-     Emp_08 Present             0.651     15:26:49
-     Emp_09 Present             0.684     15:26:51
-     Emp_10 Present             0.665     15:26:53
-     Emp_11 Present             0.526     15:26:55
-     Emp_12 Present             0.504     15:26:58
-     Emp_13 Present             0.481     15:27:00
-     Emp_14 Present             0.529     15:27:02
-     Emp_15 Present             0.821     15:27:04
-     Emp_16  Absent             0.000            -
-     Emp_17  Absent             0.000            -
-     Emp_18  Absent             0.000            -
-     Emp_19  Absent             0.000            -
-     Emp_20  Absent             0.000            -
 
 خروجی مدل به صورت زیر است که با میزان اطمینان مشخص می کند که ایا تصویر شناسایی شده و دردیتاست موجود است یا خیرهمچنین در تصویر اخر فرد مورد برسی از زوایای مختلف مورد ازمون قرار گرفته است :
 ![3](Images/3.png)
